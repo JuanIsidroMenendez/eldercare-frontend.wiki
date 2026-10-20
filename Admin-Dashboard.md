@@ -1,5 +1,3 @@
-Admin Dashboard
-
 ## Descripción general
 Layout principal de administración (`AdminLayout`). Proporciona la estructura común con cabecera, menú de navegación lateral/móvil y área de contenido donde se renderizan las vistas hijas.
 
